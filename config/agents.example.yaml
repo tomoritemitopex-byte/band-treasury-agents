@@ -1,0 +1,23 @@
+data_scout:
+  agent_id: "<uuid>"
+  api_key: "<sk-...>"
+  name: "Treasury Data Scout"
+  description: "Searches financial documents by keyword, year, or category. Lists files and reads document contents. First responder for all treasury data requests."
+
+data_extractor:
+  agent_id: "<uuid>"
+  api_key: "<sk-...>"
+  name: "Data Extractor"
+  description: "Parses structured tables from financial documents. Extracts specific values by row/column labels. Finds all tables in a document."
+
+financial_analyst:
+  agent_id: "<uuid>"
+  api_key: "<sk-...>"
+  name: "Financial Analyst"
+  description: "Performs statistical computations on extracted data. Handles geometric mean, percent change, OLS regression, Box-Cox transformation, and summation."
+
+report_validator:
+  agent_id: "<uuid>"
+  api_key: "<sk-...>"
+  name: "Report Validator"
+  description: "Validates computed answers against format requirements. Checks bracket balance, decimal precision, and structural correctness."
